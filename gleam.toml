@@ -15,10 +15,10 @@ version = "1.0.0"
 [dependencies]
 gleam_stdlib = ">= 0.34.0 and < 2.0.0"
 gladvent = ">= 2.2.1 and < 3.0.0"
-tote = ">= 1.0.2 and < 2.0.0"
-glearray = ">= 2.1.0 and < 3.0.0"
-graph = ">= 0.1.0 and < 1.0.0"
-rememo = ">= 3.3.0 and < 4.0.0"
+#tote = ">= 1.0.2 and < 2.0.0"
+#glearray = ">= 2.1.0 and < 3.0.0"
+#graph = ">= 0.1.0 and < 1.0.0"
+# rememo = ">= 3.3.0 and < 4.0.0"
 
 [dev-dependencies]
 gleeunit = ">= 1.0.0 and < 2.0.0"
@@ -32,3 +32,6 @@ gleeunit = ">= 1.0.0 and < 2.0.0"
 6 = {pt_1 = 4559, pt_2 = 1604}
 7 = {pt_1 = 3351424677624, pt_2 = 204976636995111}
 8 = {pt_1 = 252, pt_2 = 839}
+
+[gladvent.2026]
+1 = {pt_1 = 281965740, pt_2 = 143638748}

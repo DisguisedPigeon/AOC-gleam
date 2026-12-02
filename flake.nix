@@ -44,7 +44,7 @@
               pre-commit
 
             ]
-            ++ lib.optional stdenv.isLinux inotify-tools;
+            ++ lib.optional stdenv.hostPlatform.isLinux inotify-tools;
           };
         };
 
