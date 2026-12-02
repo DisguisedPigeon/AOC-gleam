@@ -4,7 +4,8 @@ import gleam/int
 import gleam/list
 import gleam/set.{type Set}
 import gleam/string
-//import rememo/memo
+// TODO : Look for an alternative
+// import rememo/memo
 
 pub fn parse(input: String) -> Dict(String, Set(String)) {
   string.split(input, "\n")
