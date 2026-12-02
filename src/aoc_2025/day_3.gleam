@@ -51,7 +51,12 @@ fn fast_joltage(
   list.fold(over: banks, from: 0, with: fn(acc: Int, rest: List(Int)) -> Int {
     let Accumulator(n, _rest) =
       // This will be the minimum number of candidates we must have left for each choice
-      list.range(from: number_of_chosen_cells - 1, to: 0)
+      int.range(
+        from: number_of_chosen_cells - 1,
+        to: 0,
+        with: [],
+        run: list.prepend,
+      )
       |> list.fold(from: Accumulator(0, rest), with: max_possible_joltage)
 
     acc + n

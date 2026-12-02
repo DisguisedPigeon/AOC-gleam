@@ -107,7 +107,10 @@ fn find_antinodes_for_pair(
     Ok(Antenna(a)), Ok(Antenna(b)) if a == b -> {
       let vab = #(vb.0 - va.0, vb.1 - va.1)
       let max_side = int.max(size.w, size.h)
-      use acc, element <- list.fold(list.range(0, max_side), [])
+      use acc, element <- list.fold(
+        int.range(from: 0, to: max_side, with: [], run: list.prepend),
+        [],
+      )
       [
         #(va.0 - vab.0 * element, va.1 - vab.1 * element),
         #(vb.0 + vab.0 * element, vb.1 + vab.1 * element),

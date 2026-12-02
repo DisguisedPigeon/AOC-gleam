@@ -23,7 +23,7 @@ pub fn parse(input: String) -> List(Range) {
 pub fn pt_1(input: List(Range)) {
   // Takes in a range and returns a list of contained values
   let actualize_range = fn(range: Range) -> List(Int) {
-    list.range(from: range.start, to: range.end)
+    int.range(from: range.start, to: range.end, with: [], run: list.prepend)
   }
 
   list.map(input, with: actualize_range)
@@ -44,7 +44,9 @@ pub fn pt_1(input: List(Range)) {
 }
 
 pub fn pt_2(input: List(Range)) {
-  list.map(input, fn(range) { list.range(from: range.start, to: range.end) })
+  list.map(input, fn(range) {
+    int.range(from: range.start, to: range.end, with: [], run: list.prepend)
+  })
   |> list.flatten
   |> list.map(int.to_string)
   |> list.filter_map(is_invalid_and_parse)
