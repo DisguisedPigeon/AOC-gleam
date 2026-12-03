@@ -19,10 +19,6 @@ tote = ">= 1.1.0 and < 2.0.0"
 graph = ">= 1.0.1 and < 2.0.0"
 glearray = ">= 2.1.2 and < 3.0.0"
 memo_gleam = ">= 1.0.0 and < 2.0.0"
-#tote = ">= 1.0.2 and < 2.0.0"
-#glearray = ">= 2.1.0 and < 3.0.0"
-#graph = ">= 0.1.0 and < 1.0.0"
-# rememo = ">= 3.3.0 and < 4.0.0"
 
 [dev-dependencies]
 gleeunit = ">= 1.0.0 and < 2.0.0"
@@ -40,3 +36,4 @@ gleeunit = ">= 1.0.0 and < 2.0.0"
 [gladvent.2026]
 1 = {pt_1 = 281965740, pt_2 = 143638748}
 2 = {pt_1 = 3529, pt_2 = 5815}
+3 = {pt_1 = 294, pt_2 = 1317}
