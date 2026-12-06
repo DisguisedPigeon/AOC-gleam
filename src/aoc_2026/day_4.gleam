@@ -1,7 +1,6 @@
 import gleam/dict.{type Dict}
 import gleam/int
 import gleam/list
-import gleam/set
 import gleam/string
 
 pub type Bar {
